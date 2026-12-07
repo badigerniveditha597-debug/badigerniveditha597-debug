@@ -1,12 +1,4 @@
 
-name: Generate Snake Animation
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
 name: Generate Snake
 
 on:
@@ -28,28 +20,6 @@ jobs:
           outputs: dist/github-contribution-grid-snake.svg
 
       - uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
-
-
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: badigerniveditha597-debug
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-
-      - name: Deploy Snake
-        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
