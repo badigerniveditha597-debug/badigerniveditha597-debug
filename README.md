@@ -6,8 +6,7 @@
 ### Aspiring Software Developer | CSE Student
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Programming;Learning+Java+and+Python;Building+Projects+and+Growing+Every+Day" />
-
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="400" />
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/08fa9f5b-dcb7-4f5e-8721-203468dda5f3" width="450" />
 </div>
 
 ---
