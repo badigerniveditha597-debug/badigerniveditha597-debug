@@ -38,22 +38,6 @@
 
 
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-<img src="./profile/stats.svg" width="48%" />
-<img src="./profile/top-langs.svg" width="48%" />
-</p>
-
-<h2 align="center">🔥 Contribution Streak</h2>
-
-<p align="center">
-<img src="./profile/streak.svg" />
-</p>
-<p align="center">
-<img src="https://raw.githubusercontent.com/badigerniveditha597-debug/badigerniveditha597-debug/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
-
 ---
 
 <h2 align="center">✨ Thanks for Visiting My Profile!</h2>
