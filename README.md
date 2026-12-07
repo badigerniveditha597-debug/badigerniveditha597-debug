@@ -32,13 +32,23 @@
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<h2 align="center">📊 My GitHub Statistics</h2>
 
-<img src="https://github-readme-stats.vercel.app/api?username=badigerniveditha597-debug&show_icons=true&theme=default&hide_border=true&rank_icon=github" width="48%" />
+<p align="center">
+  <img width="48%"
+  src="https://github-readme-stats.vercel.app/api?username=badigerniveditha597-debug&show_icons=true&theme=default&hide_border=true"
+  />
+  <img width="48%"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=badigerniveditha597-debug&layout=compact&theme=default&hide_border=true"
+  />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=badigerniveditha597-debug&layout=compact&theme=default&hide_border=true" width="42%" />
+<h2 align="center">🔥 Contribution Streak</h2>
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=badigerniveditha597-debug&theme=default&hide_border=true"/>
+</p>
+
 
 ---
 
