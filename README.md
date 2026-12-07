@@ -1,61 +1,91 @@
-# Hi, I'm Niveditha 👋
 
-🎓 Computer Science Engineering Student  
-💻 Aspiring Software Developer  
-🌱 Currently learning Java, Python, DSA and Web Development  
-🎯 Focused on building projects and preparing for software placements
+<div align="center">
 
-## 🚀 About Me
+# Hi, I'm Niveditha Badiger 👋
 
-- I'm a Computer Science Engineering student passionate about technology and software development.
-- Currently strengthening my programming skills and problem-solving abilities.
-- Learning Java, Python, Data Structures and Algorithms.
-- Interested in AI/ML, software development and cybersecurity.
-- I enjoy learning new technologies and building practical projects.
+### Aspiring Software Developer | CSE Student
 
-## 🛠️ Tech Stack
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Programming;Learning+Java+and+Python;Building+Projects+and+Growing+Every+Day" />
 
-**Languages**
-- Java
-- Python
-- C
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" />
 
-**Web Technologies**
-- HTML
-- CSS
-- JavaScript
-
-**Tools**
-- Git & GitHub
-- VS Code
-- Eclipse
-- MySQL
-
-## 📚 Currently Learning
-
-- Java Programming
-- Data Structures & Algorithms
-- Python Programming
-- Problem Solving
-- Full-Stack Development
-
-## 📌 Projects
-
-- Hostel Management System – Java, MySQL, JSP, Servlets
-- Java Practice Programs – Basic Java programs and problem-solving exercises
-- AI/ML and Web Development Projects – Exploring and building projects
-
-## 📈 My Goals
-
-- Improve my coding and problem-solving skills.
-- Build real-world projects.
-- Maintain a consistent GitHub contribution streak.
-- Prepare for software engineering placements.
-
-## 🤝 Connect With Me
-
-- GitHub: [@badigerniveditha597-debug](https://github.com/badigerniveditha597-debug)
+</div>
 
 ---
 
-⭐ *Learning every day. Building step by step.*
+## 👩‍💻 About Me
+
+- 🎓 Computer Science Engineering Student
+- 💻 Interested in Software Development
+- 🌱 Currently learning Java and Python
+- 🧠 Practicing Data Structures and Algorithms
+- 🚀 Building projects and improving my programming skills
+- 🎯 Working towards becoming a skilled Software Developer
+
+---
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github,vscode,spring" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=badigerniveditha597-debug&show_icons=true&theme=default&hide_border=true&rank_icon=github" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=badigerniveditha597-debug&layout=compact&theme=default&hide_border=true" width="42%" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=badigerniveditha597-debug&theme=default&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/badigerniveditha597-debug/badigerniveditha597-debug/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/badigerniveditha597-debug">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ "Consistency is the key to becoming a better developer."
+
+![Profile Views](https://komarev.com/ghpvc/?username=badigerniveditha597-debug&color=2563EB&style=flat)
+
+**Thanks for visiting my profile! 💙**
+
+</div>
